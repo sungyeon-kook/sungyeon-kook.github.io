@@ -91,14 +91,14 @@ cv:
         url: https://doi.org/10.1109/QCE60285.2024.00142
 
     Projects:
-      - name: Low-Spatial-Cost CCZ Magic-State Factory
+      - name: Direct-Coupled Magic-State Factories
         start_date: 2025
         end_date: present
-        summary: Designed a compact surface-code CCZ magic-state factory based on Pauli-product measurements.
+        summary: Designed direct-coupled CCZ magic-state factory architectures in which T states are consumed where they are produced.
         highlights:
-          - Converted the [[8,3,2]] CCZ distillation circuit into eight Z-basis pi/8 Pauli-product joint measurements.
-          - Reduced the factory from 12 to 4 persistent logical patches.
-          - Reduced spatial cost by 71.4 percent and space-time volume by 37.7 percent.
+          - Showed that reading a T state in the X or Y basis, chosen by the merge outcome, performs the correction a separate patch would otherwise do.
+          - Proved the rule for both rotation signs and checked it on every measurement branch.
+          - Two architectures 24 percent and 29 percent smaller than a re-optimized Litinski factory, without a larger space-time volume.
       - name: Surface-Code Decoder and Code Switching
         start_date: 2024
         end_date: present
