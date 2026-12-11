@@ -1,15 +1,33 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: false
-nav_order: 6
-calendar: true
+title: teaching & outreach
+description: Teaching, seminars, and community events.
+nav: true
+nav_order: 5
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+### Qiskit Fall Fest 2023, Korea University
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Korea University had no student group for quantum information, so in 2023 I co-founded **QUICK** (QUantum Information Club at Korea University) with two classmates and served as its treasurer. That fall we hosted the university's first **Qiskit Fall Fest**, a two-week hackathon with IBM Quantum. I wrote its final challenge problems on the Shor and surface codes, paced so that participants without prior coursework in error correction could reach the end.
 
-{% include courses.liquid %}
+<div class="row justify-content-sm-center">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/news/qiskit_fallfest_2023.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  Qiskit Fall Fest 2023 at Korea University. Organizers in purple, participants in orange.
+</div>
+
+### Seminar series on quantum LDPC codes, KISTI (2026)
+
+My colleagues at KISTI come from both physics and engineering, so I organized a four-talk internal seminar series on quantum LDPC codes that opened with the Hamming code, recast its parity checks as the stabilizers of a quantum code, and built toward code structure and decoding.
+
+### Teaching assistant, Korea University (Fall 2024)
+
+For Prof. Joongheon Kim's _Data Science and Artificial Intelligence_ course, I wrote Python exercises and taught a session built around them.
+
+### IBM Qiskit Advocate (2025–present)
+
+Member of IBM Quantum's global community program for quantum computing education and outreach.
