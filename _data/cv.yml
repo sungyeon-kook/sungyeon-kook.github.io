@@ -63,21 +63,22 @@ cv:
           - Advisor: Prof. Mahn-Soo Choi
 
     Publications:
-      - title: Quantum Crandall reduction for pseudo-Mersenne moduli - structure-aware circuits and surface-code resource analysis
-        authors: [Changyeol Lee, Sungyeon Kook, Wooyeong Song, Kwangil Bae, Ilkwon Sohn]
-        publisher: Manuscript in preparation for submission to Quantum Science and Technology
-        releaseDate: 2026
-        summary: Equal contribution by Changyeol Lee and Sungyeon Kook.
-      - title: Asymmetry-aided Measurement-Based Quantum Repeaters and Distributed Quantum Computing with a Decoder-Free Client
-        authors: [Wooyeong Song, Sungyeon Kook, Wonhyuk Lee, Ilkwon Sohn]
-        publisher: Under review at IEEE Network
-        releaseDate: 2026
-        url: https://arxiv.org/abs/2607.11238
-      - title: Low Spatial Cost CCZ Magic State Factory
+      - title: Direct-Coupled Architectures for Magic-State Factories
         authors: [Sungyeon Kook, Yujin Kang, Ilkwon Sohn, Jun Heo]
-        publisher: Under review at Quantum Information Processing
+        publisher: Under review at IEEE Transactions on Quantum Engineering
         releaseDate: 2026
         url: https://arxiv.org/abs/2606.24170
+      - title: Efficient Quantum Modular Reduction - Crandall Reduction and Its Fault-Tolerant Resource Analysis
+        authors: [Changyeol Lee, Sungyeon Kook, Wooyeong Song, Kwangil Bae, Wonhyuk Lee, Ilkwon Sohn]
+        publisher: Under review at Scientific Reports
+        releaseDate: 2026
+        summary: Equal contribution by Changyeol Lee and Sungyeon Kook.
+        url: https://arxiv.org/abs/2608.11563
+      - title: Asymmetry-Aided Measurement-Based Quantum Repeaters and Distributed Quantum Computing with a Decoder-Free Client
+        authors: [Wooyeong Song, Sungyeon Kook, Wonhyuk Lee, Ilkwon Sohn]
+        publisher: Under review at npj Quantum Information
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2607.11238
       - title: Limited Connectivity Quantum Architectures - Enhancing Surface Code Implementation Through Routing Qubits
         authors: [Sungyeon Kook, Yujin Kang, Jun Heo]
         publisher: ICTC 2024
