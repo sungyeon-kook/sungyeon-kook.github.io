@@ -5,7 +5,6 @@ description: CCZ magic-state factories 24% and 29% smaller than a re-optimized L
 img: assets/img/projects/ccz_layouts.png
 importance: 1
 category: fault tolerance
-related_publications: true
 ---
 
 <div class="row justify-content-sm-center">

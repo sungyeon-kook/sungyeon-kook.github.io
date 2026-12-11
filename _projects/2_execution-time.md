@@ -5,7 +5,6 @@ description: A runtime model that charges every T layer for the time the decoder
 img: assets/img/projects/cr_runtime.png
 importance: 2
 category: fault tolerance
-related_publications: true
 ---
 
 A teleported T gate cannot be corrected until the syndrome data before it have been decoded. I built an execution-time model that charges every T layer for this wait, so that decoder speed and backlog enter the runtime of a fault-tolerant circuit directly.

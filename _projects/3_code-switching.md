@@ -5,7 +5,6 @@ description: Fault-tolerant switching from a Bacon-Shor code to a surface code, 
 img: assets/img/projects/rep_roundtrip.png
 importance: 3
 category: fault tolerance
-related_publications: true
 ---
 
 **Bacon-Shor to surface code.** In a quantum network, an asymmetric Bacon-Shor code carries a logical qubit across lossy links to a client that computes on a surface code. I proposed adapting magic-state injection to grow the small code into the large patch, keeping the Bacon-Shor gauges until the new stabilizers have a syndrome history, and simulated the protocol in Stim. Co-measuring same-type gauges and new stabilizers during the activation window keeps the stitching-window distance at m, where an abrupt switch would give distance 1.
