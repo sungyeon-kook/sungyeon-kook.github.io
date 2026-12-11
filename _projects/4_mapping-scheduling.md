@@ -4,7 +4,6 @@ title: Architecture-Aware Mapping and Scheduling
 description: Fitting surface codes and their circuits onto hardware with limited connectivity and crosstalk.
 importance: 4
 category: fault tolerance
-related_publications: true
 ---
 
 **Routing qubits.** My first paper added routing qubits to fit a surface code onto a chip whose connectivity is too limited for the standard layout.
