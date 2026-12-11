@@ -30,7 +30,7 @@ cv:
         highlights:
           - "Thesis: Logical qubits based on surface code at quantum gate level (Advisor: Prof. Jun Heo)"
 
-    Research Experience:
+    Experience:
       - company: Korea Institute of Science and Technology Information (KISTI)
         position: Post-Master Researcher, Quantum Network Research Center
         location: Daejeon, Republic of Korea
@@ -108,78 +108,24 @@ cv:
         url: https://ieeexplore.ieee.org/document/10821159
 
     International Presentations:
-      - title: Low Spatial Overhead CCZ Magic State Factory
-        authors: [Sungyeon Kook]
-        publisher: Poster, International Conference on ICT Convergence (ICTC 2025)
-        releaseDate: 2025-10
-      - title: Resource-Efficient Logical Qubit Architectures for Magic State Consumption
-        authors: [Sungyeon Kook]
-        publisher: Poster, Quantum Error Correction Conference (QEC 2025), Yale University
-        releaseDate: 2025-08
-      - title: Limited Connectivity Quantum Architectures - Enhancing Surface Code Implementation Through Routing Qubits
-        authors: [Sungyeon Kook]
-        publisher: Oral, International Conference on ICT Convergence (ICTC 2024)
-        releaseDate: 2024-10
-      - title: Korean domestic conferences
-        authors: [Sungyeon Kook]
-        publisher: 18 contributions, 10 as presenter (8 oral, 2 posters), mostly at KICS conferences
-        releaseDate: 2023-2026
+      - bullet: "**Low Spatial Overhead CCZ Magic State Factory**, poster, International Conference on ICT Convergence (ICTC 2025), Oct. 2025"
+      - bullet: "**Resource-Efficient Logical Qubit Architectures for Magic State Consumption**, poster, Quantum Error Correction Conference (QEC 2025), Yale University, Aug. 2025"
+      - bullet: "**Limited Connectivity Quantum Architectures: Enhancing Surface Code Implementation Through Routing Qubits**, oral, International Conference on ICT Convergence (ICTC 2024), Oct. 2024"
+      - bullet: "Korean domestic conferences: 18 contributions, 10 as presenter (8 oral, 2 posters), 2023-2026"
 
     Teaching and Mentoring:
-      - company: KISTI
-        position: Organizer and Speaker, Internal Seminar Series on Quantum LDPC Codes (4 talks)
-        start_date: 2026
-        end_date: 2026
-        highlights:
-          - Opened with the Hamming code and built toward quantum code structure and decoding for colleagues from physics and engineering.
-      - company: Korea University
-        position: Teaching Assistant, Data Science and Artificial Intelligence (Prof. Joongheon Kim)
-        start_date: 2024-09
-        end_date: 2024-12
-        highlights:
-          - Wrote Python exercises, taught a session built around them, graded assignments and exams, and answered student questions.
-      - company: Private tutoring
-        position: Tutor in Mathematics, English, and Science
-        start_date: 2020
-        end_date: 2023
-        highlights:
-          - Tutored middle and high school students throughout my undergraduate studies.
+      - bullet: "**Organizer and Speaker, internal seminar series on quantum LDPC codes**, KISTI, 2026. Four talks for colleagues from physics and engineering, opening with the Hamming code and building toward quantum code structure and decoding."
+      - bullet: "**Teaching Assistant, Data Science and Artificial Intelligence** (Prof. Joongheon Kim), Korea University, Fall 2024. Wrote Python exercises, taught a session built around them, graded assignments and exams, and answered student questions."
+      - bullet: "**Private tutor** in mathematics, English, and science for middle and high school students, 2020-2023."
 
     Outreach and Activities:
-      - company: Quantum Korea 2026
-        position: KISTI Booth Operator
-        start_date: 2026
-        end_date: 2026
-      - company: IBM Quantum
-        position: Qiskit Advocate
-        start_date: 2025-08
-        end_date: present
-      - company: Qiskit Fall Fest 2023, Korea University
-        position: Organizer and Problem Setter
-        start_date: 2023-11
-        end_date: 2023-11
-        highlights:
-          - Organized the university's first Qiskit Fall Fest with IBM Quantum and wrote its final challenge problems on the Shor and surface codes.
-      - company: QUantum Information Club at Korea University (QUICK)
-        position: Co-Founder and Treasurer
-        start_date: 2023
-        end_date: 2023
-        highlights:
-          - Co-founded the university's first student club for quantum information with two classmates.
-      - company: Student startup
-        position: Website and Mobile App Developer
-        start_date: 2022
-        end_date: 2022
-      - company: Samsung Life Financial Character Education Program
-        position: Volunteer Instructor
-        start_date: 2021
-        end_date: 2021
-        highlights:
-          - Taught saving, insurance, and stocks to middle school students through games, and hosted our team's educational video.
-      - company: Hardware and Software (HandS), School of Electrical Engineering, Korea University
-        position: Member, Engineering Project Club
-        start_date: 2020
-        end_date: 2023
+      - bullet: "**KISTI booth operator**, Quantum Korea 2026"
+      - bullet: "**IBM Qiskit Advocate**, IBM Quantum, 2025-present"
+      - bullet: "**Organizer and problem setter, Qiskit Fall Fest 2023**, Korea University. Organized the university's first Qiskit Fall Fest with IBM Quantum and wrote its final challenge problems on the Shor and surface codes. [Photo](/teaching/)"
+      - bullet: "**Co-founder and treasurer, QUantum Information Club at Korea University (QUICK)**, 2023. Co-founded the university's first student club for quantum information with two classmates."
+      - bullet: "**Website and mobile app developer**, student startup, 2022"
+      - bullet: "**Volunteer instructor, Samsung Life Financial Character Education Program**, 2021. Taught saving, insurance, and stocks to middle school students through games, and hosted our team's educational video."
+      - bullet: "**Member, Hardware and Software (HandS)**, engineering project club, School of Electrical Engineering, Korea University, 2020-2023"
 
     Honors and Awards:
       - title: Semester Great Honors
@@ -212,7 +158,7 @@ cv:
         keywords: Korean (native), English
 
     Selected Coursework:
-      - name: Graduate
-        keywords: Quantum Information Physics I and II, Quantum Communication and Cryptography, Information Theory, Advanced Algorithms, Queueing Theory, Probability and Random Processes
-      - name: Undergraduate
-        keywords: Quantum Information Physics, Information and Coding Theory, Digital Communications, Code and System Optimization, Data Structures and Algorithms, Signals and Systems
+      - label: Graduate
+        details: Quantum Information Physics I and II, Quantum Communication and Cryptography, Information Theory, Advanced Algorithms, Queueing Theory, Probability and Random Processes
+      - label: Undergraduate
+        details: Quantum Information Physics, Information and Coding Theory, Digital Communications, Code and System Optimization, Data Structures and Algorithms, Signals and Systems
