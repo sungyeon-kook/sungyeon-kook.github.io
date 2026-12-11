@@ -4,7 +4,7 @@ permalink: /teaching/
 title: teaching & outreach
 description: Teaching, seminars, and community events.
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 ### Qiskit Fall Fest 2023, Korea University

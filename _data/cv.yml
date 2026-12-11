@@ -1,10 +1,10 @@
 cv:
   name: Sungyeon Kook
-  label: Post-Master Researcher in Quantum Information
+  label: Post-Master Researcher, Quantum Network Research Center, KISTI
   email: kooksungyeon310@gmail.com
   location: Daejeon, Republic of Korea
   image: ""
-  summary: Researcher working on quantum error correction, fault-tolerant quantum computing, quantum information theory, quantum algorithms, and error-correcting codes.
+  summary: I work on quantum error correction and fault-tolerant quantum computing, from magic-state factories and logical operations between codes to decoders and resource estimation, and I have run small error-correction experiments on superconducting qubits.
   social_networks:
     - network: GitHub
       username: sungyeon-kook
@@ -18,12 +18,17 @@ cv:
         studyType: M.S.
         start_date: 2024-03
         end_date: 2026-02
+        highlights:
+          - "Thesis: Method for Implementing Low Spatial Cost CCZ Magic State Factory (Advisor: Prof. Jun Heo)"
+          - GPA 4.15/4.5
       - institution: Korea University
         location: Seoul, Republic of Korea
         area: Electrical Engineering
         studyType: B.S.
         start_date: 2020-03
         end_date: 2024-02
+        highlights:
+          - "Thesis: Logical qubits based on surface code at quantum gate level (Advisor: Prof. Jun Heo)"
 
     Experience:
       - company: Korea Institute of Science and Technology Information (KISTI)
@@ -32,35 +37,47 @@ cv:
         start_date: 2026-03
         end_date: present
         highlights:
-          - Advisor: Dr. Ilkwon Sohn
+          - "Host: Dr. Ilkwon Sohn"
+          - Built an execution-time model that charges every T layer for decoding latency and decoder backlog, used to evaluate quantum Crandall modular reduction (co-first author).
+          - Proposed a fault-tolerant Bacon-Shor-to-surface-code switch based on encoded injection for distributed quantum computing.
+          - Constructed logical measurements for higher-dimensional hypergraph-product codes whose distance is certified by one classical check per factor code.
       - company: Korea University
         position: Graduate Research Assistant, Communications and Information Systems Laboratory
         location: Seoul, Republic of Korea
         start_date: 2024-03
         end_date: 2026-02
         highlights:
-          - Advisor: Prof. Jun Heo
+          - "Advisor: Prof. Jun Heo"
+          - Designed direct-coupled CCZ magic-state factories that are 24% and 29% smaller than a re-optimized Litinski factory.
+          - Formulated crosstalk-induced CNOT conflicts as graph coloring and scheduled a surface-code stabilizer circuit at depth 8.
+          - Compared surface-code mappings on heavy-hexagon hardware and built a greedy DAG Qiskit transpiler pass that reduced average circuit depth from 73 to 61.4.
+          - Built Stim-PyMatching decoding pipelines and an erasure-aware MWPM decoder.
       - company: Korea Research Institute of Standards and Science (KRISS)
         position: Visiting Student Researcher, Center for Superconducting Quantum Computing System
         location: Daejeon, Republic of Korea
         start_date: 2024-08
         end_date: 2025-08
         highlights:
-          - Advisor: Dr. Hwan-Seop Yeo
+          - "Host: Dr. Hwan-Seop Yeo (three month-long visits)"
+          - Characterized superconducting qubits by spectroscopy, T1/T2 measurements, DRAG calibration, and randomized benchmarking.
+          - Implemented stabilizer-projection circuits of a small surface code and verified them by state tomography.
+          - Developed Python experimental-control software for Zurich Instruments hardware.
       - company: Korea University
         position: Undergraduate Research Assistant, Communications and Information Systems Laboratory
         location: Seoul, Republic of Korea
         start_date: 2023-01
         end_date: 2024-02
         highlights:
-          - Advisor: Prof. Jun Heo
+          - "Advisor: Prof. Jun Heo"
+          - Wrote my bachelor's thesis on surface-code logical qubits at the quantum gate level.
       - company: Korea University
-        position: Undergraduate Research Assistant, Quantum Control Laboratory
+        position: Undergraduate Research Intern, Quantum Control Laboratory
         location: Seoul, Republic of Korea
         start_date: 2023-07
         end_date: 2023-08
         highlights:
-          - Advisor: Prof. Mahn-Soo Choi
+          - "Advisor: Prof. Mahn-Soo Choi"
+          - Developed a quantum kernel method over one summer.
 
     Publications:
       - title: Direct-Coupled Architectures for Magic-State Factories
@@ -81,79 +98,67 @@ cv:
         url: https://arxiv.org/abs/2607.11238
       - title: Limited Connectivity Quantum Architectures - Enhancing Surface Code Implementation Through Routing Qubits
         authors: [Sungyeon Kook, Yujin Kang, Jun Heo]
-        publisher: ICTC 2024
+        publisher: International Conference on ICT Convergence (ICTC), oral
         releaseDate: 2024
-        url: https://doi.org/10.1109/ICTC63764.2024.10826938
+        url: https://ieeexplore.ieee.org/document/10826661
       - title: Magic State Distillation with Reduced Time Cost
         authors: [Yujin Kang, Youshin Chung, Huidan Zheng, Sungyeon Kook, Jun Heo]
-        publisher: IEEE QCE 2024
+        publisher: IEEE International Conference on Quantum Computing and Engineering (QCE)
         releaseDate: 2024
-        url: https://doi.org/10.1109/QCE60285.2024.00142
+        url: https://ieeexplore.ieee.org/document/10821159
 
-    Projects:
-      - name: Direct-Coupled Magic-State Factories
-        start_date: 2025
-        end_date: present
-        summary: Designed direct-coupled CCZ magic-state factory architectures in which T states are consumed where they are produced.
-        highlights:
-          - Showed that reading a T state in the X or Y basis, chosen by the merge outcome, performs the correction a separate patch would otherwise do.
-          - Proved the rule for both rotation signs and checked it on every measurement branch.
-          - Two architectures 24 percent and 29 percent smaller than a re-optimized Litinski factory, without a larger space-time volume.
-      - name: Surface-Code Decoder and Code Switching
-        start_date: 2024
-        end_date: present
-        summary: Developed decoding and code-switching methods for fault-tolerant quantum computing.
-        highlights:
-          - Built a Stim-PyMatching decoding pipeline for rotated surface codes.
-          - Developed an erasure-aware MWPM decoder using dynamically reweighted matching graphs.
-          - Proposed a fault-tolerant Bacon-Shor-to-surface-code switching protocol.
-      - name: Architecture-Aware Quantum Circuit Mapping and Scheduling
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - Designed Heavy-Hex surface-code mapping strategies.
-          - Developed a QODG-based scheduling framework for checkerboard architectures.
-          - Implemented a Greedy DAG Qiskit transpiler pass, reducing average circuit depth from 73 to 61.4.
-      - name: Fault-Tolerant Resource Analysis for Quantum Modular Reduction
-        start_date: 2025
-        end_date: present
-        highlights:
-          - Developed a surface-code resource-estimation framework incorporating code distance, logical-error requirements, magic-state factories, decoder throughput, and backlog.
-          - Formulated a runtime model incorporating T-depth, feed-forward latency, and decoder performance.
-          - Reduced estimated execution time from 53.77 ms to 30.05 ms under Sparse Blossom decoding.
-      - name: Experimental Superconducting Quantum Computing
-        start_date: 2024
-        end_date: 2025
-        highlights:
-          - Developed Python-based experimental-control software using Zurich Instruments hardware.
-          - Performed spectroscopy, randomized benchmarking, DRAG calibration, and cross-resonance gate experiments.
+    International Presentations:
+      - bullet: "**Low Spatial Overhead CCZ Magic State Factory**, poster, International Conference on ICT Convergence (ICTC 2025), Oct. 2025"
+      - bullet: "**Resource-Efficient Logical Qubit Architectures for Magic State Consumption**, poster, Quantum Error Correction Conference (QEC 2025), Yale University, Aug. 2025"
+      - bullet: "**Limited Connectivity Quantum Architectures: Enhancing Surface Code Implementation Through Routing Qubits**, oral, International Conference on ICT Convergence (ICTC 2024), Oct. 2024"
+      - bullet: "Korean domestic conferences: 18 contributions, 10 as presenter (8 oral, 2 posters), 2023-2026"
+
+    Teaching and Mentoring:
+      - bullet: "**Organizer and Speaker, internal seminar series on quantum LDPC codes**, KISTI, 2026. Four talks for colleagues from physics and engineering, opening with the Hamming code and building toward quantum code structure and decoding."
+      - bullet: "**Teaching Assistant, Data Science and Artificial Intelligence** (Prof. Joongheon Kim), Korea University, Fall 2024. Wrote Python exercises, taught a session built around them, graded assignments and exams, and answered student questions."
+      - bullet: "**Private tutor** in mathematics, English, and science for middle and high school students, 2020-2023."
+
+    Outreach and Activities:
+      - bullet: "**KISTI booth operator**, Quantum Korea 2026"
+      - bullet: "**IBM Qiskit Advocate**, IBM Quantum, 2025-present"
+      - bullet: "**Organizer and problem setter, Qiskit Fall Fest 2023**, Korea University. Organized the university's first Qiskit Fall Fest with IBM Quantum and wrote its final challenge problems on the Shor and surface codes. [Photo](/teaching/)"
+      - bullet: "**Co-founder and treasurer, QUantum Information Club at Korea University (QUICK)**, 2023. Co-founded the university's first student club for quantum information with two classmates."
+      - bullet: "**Website and mobile app developer**, student startup, 2022"
+      - bullet: "**Volunteer instructor, Samsung Life Financial Character Education Program**, 2021. Taught saving, insurance, and stocks to middle school students through games, and hosted our team's educational video."
+      - bullet: "**Member, Hardware and Software (HandS)**, engineering project club, School of Electrical Engineering, Korea University, 2020-2023"
+
+    Honors and Awards:
+      - title: Semester Great Honors
+        date: 2023
+        awarder: Korea University
+      - title: Excellence Award (President's Award), Creative Challenger Program
+        date: 2022
+        awarder: Korea University
+      - title: Encouragement Award, Startup Express Summer Session
+        date: 2022
+        awarder: Korea University
+      - title: Selected Team, Student Startup Promising Teams 300
+        date: 2022
+        awarder: Ministry of Education and Ministry of Science and ICT
+      - title: Outstanding Team Award, Financial Character Education Program
+        date: 2021
+        awarder: Samsung Life
+      - title: National Champion (Team), EBS Scholarship Quiz
+        date: 2019
+        awarder: Korea Educational Broadcasting System and SK Group
 
     Skills:
       - name: Programming
-        keywords: Python, C++, MATLAB
+        keywords: Python, C, MATLAB
       - name: Quantum Software
-        keywords: Qiskit, PennyLane, Stim, PyMatching
-      - name: Experimental Platforms
-        keywords: Zurich Instruments, Superconducting Quantum Computing
+        keywords: Qiskit, Stim, PyMatching, PennyLane
+      - name: Experimental
+        keywords: Superconducting-qubit characterization, Zurich Instruments control hardware
+      - name: Languages
+        keywords: Korean (native), English
 
-    Awards:
-      - title: Outstanding Academic Achievement
-        date: 2023
-        awarder: Korea University
-
-    Volunteer:
-      - company: QUantum Information Club at Korea university (QUICK)
-        position: Founder and Treasurer
-        start_date: 2023-01
-        end_date: 2023-12
-        highlights:
-          - Co-founded the first undergraduate quantum information club at Korea University.
-          - Organized the first IBM Qiskit Fall Festival hosted at Korea University.
-
-    Teaching:
-      - company: Korea University
-        position: Teaching Assistant, Data Science and Artificial Intelligence
-        start_date: 2024-09
-        end_date: 2024-12
-        highlights:
-          - Provided programming and data analysis instruction for undergraduate students.
+    Selected Coursework:
+      - label: Graduate
+        details: Quantum Information Physics I and II, Quantum Communication and Cryptography, Information Theory, Advanced Algorithms, Queueing Theory, Probability and Random Processes
+      - label: Undergraduate
+        details: Quantum Information Physics, Information and Coding Theory, Digital Communications, Code and System Optimization, Data Structures and Algorithms, Signals and Systems
